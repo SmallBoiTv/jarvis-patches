@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 52,
+      "latestSeq": 53,
       "patches": [
         {
           "seq": 1,
@@ -8048,6 +8048,18 @@
           "size": 71557902,
           "description": "Fix tightened clip renders freezing by making the primary duration limit input-side",
           "date": "2026-11-28",
+          "restartRequired": false,
+          "fileCount": 297,
+          "deletedCount": 296
+        },
+        {
+          "seq": 53,
+          "id": "735",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-735/patch-735.zip",
+          "sha256": "8eccc109041d8bc2c353860c01c9311106a6f660fe6fd1dc2c0089d6227ca40a",
+          "size": 71559637,
+          "description": "Media model menus: unstick filter-sorts (favorites/active now toggle off), media chips reset sort+search, OmniRoute fallback gains verified media model IDs, broader image/video model regexes",
+          "date": "2026-11-29",
           "restartRequired": false,
           "fileCount": 297,
           "deletedCount": 296
