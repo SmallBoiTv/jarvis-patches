@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 53,
+      "latestSeq": 54,
       "patches": [
         {
           "seq": 1,
@@ -8059,6 +8059,18 @@
           "sha256": "8eccc109041d8bc2c353860c01c9311106a6f660fe6fd1dc2c0089d6227ca40a",
           "size": 71559637,
           "description": "Media model menus: unstick filter-sorts (favorites/active now toggle off), media chips reset sort+search, OmniRoute fallback gains verified media model IDs, broader image/video model regexes",
+          "date": "2026-11-29",
+          "restartRequired": false,
+          "fileCount": 297,
+          "deletedCount": 296
+        },
+        {
+          "seq": 54,
+          "id": "736",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-736/patch-736.zip",
+          "sha256": "a85b041d009ef8923bf8d0aabcba3a5f8d0152daa3d0c9d0c87793eab7a83444",
+          "size": 71559774,
+          "description": "Images page provider/model pick now writes jarvis:page-models['images'] so Jarvis Agent image tool + /images/generations route honor the selected image model; skip 'auto' pseudo-model when seeding OmniRoute image pick",
           "date": "2026-11-29",
           "restartRequired": false,
           "fileCount": 297,
