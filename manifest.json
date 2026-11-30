@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 58,
+      "latestSeq": 59,
       "patches": [
         {
           "seq": 1,
@@ -8122,6 +8122,18 @@
           "date": "2026-11-30",
           "restartRequired": true,
           "fileCount": 309,
+          "deletedCount": 296
+        },
+        {
+          "seq": 59,
+          "id": "741",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-741/patch-741.zip",
+          "sha256": "222b1702034ac256888602eb6a194c42f7a3d185f9d143038637a5f741deee7d",
+          "size": 71578712,
+          "description": "Media Gallery: Streams source + filter chip for clip-studio downloads, hourly stale .part-Frag purge (28GB dead fragments)",
+          "date": "2026-11-30",
+          "restartRequired": true,
+          "fileCount": 300,
           "deletedCount": 296
         }
       ]
