@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 57,
+      "latestSeq": 58,
       "patches": [
         {
           "seq": 1,
@@ -8111,6 +8111,18 @@
           "restartRequired": true,
           "fileCount": 6,
           "deletedCount": 0
+        },
+        {
+          "seq": 58,
+          "id": "740",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-740/patch-740.zip",
+          "sha256": "e7d5d55db0db4f9364c75e9feddbf433078c22ccc0e4195b8ce3daf2b572899c",
+          "size": 71952125,
+          "description": "Social autopilot fixes: audible-audio probe (silent muxed tracks auto-narrate), hf-spaces as video fallback leg, clipsOnly account mode + AI-Clips-only settings toggle, clip-farm corrupt-window guard, stacked-layout per-key cam dodge",
+          "date": "2026-11-30",
+          "restartRequired": true,
+          "fileCount": 309,
+          "deletedCount": 296
         }
       ]
     }
