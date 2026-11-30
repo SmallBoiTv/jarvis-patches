@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 55,
+      "latestSeq": 56,
       "patches": [
         {
           "seq": 1,
@@ -8087,6 +8087,18 @@
           "restartRequired": true,
           "fileCount": 304,
           "deletedCount": 296
+        },
+        {
+          "seq": 56,
+          "id": "738",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-738/patch-738.zip",
+          "sha256": "125c9057bd69c2e36039206d4088004b60e11648e01d02f80234ed6083a65509",
+          "size": 543643,
+          "description": "Auth fix: persist rotated refresh tokens on getSession success — setSession discards the rotated pair so the next stored-token call hits 'Invalid Refresh Token: Already Used' and Supabase revokes the whole session family (permanent sign-out). Fixes installs silently bricked into offline mode.",
+          "date": "2026-11-30",
+          "restartRequired": true,
+          "fileCount": 2,
+          "deletedCount": 0
         }
       ]
     }
