@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 56,
+      "latestSeq": 57,
       "patches": [
         {
           "seq": 1,
@@ -8098,6 +8098,18 @@
           "date": "2026-11-30",
           "restartRequired": true,
           "fileCount": 2,
+          "deletedCount": 0
+        },
+        {
+          "seq": 57,
+          "id": "739",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-739/patch-739.zip",
+          "sha256": "90da69e6bd9757a31a6924c260a1d429c376e50bdfe0708b4bcd064d6d7f7166",
+          "size": 574409,
+          "description": "Mobile companion Jarvis Agent + Cloud GPU: bridge exposes /agent/tasks/:id step detail + /agent/providers catalog, per-task provider/model on start; auth-rotate persistence fix included (LiveStudio WIP ships too)",
+          "date": "2026-11-30",
+          "restartRequired": true,
+          "fileCount": 6,
           "deletedCount": 0
         }
       ]
