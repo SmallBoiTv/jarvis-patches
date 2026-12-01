@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 61,
+      "latestSeq": 62,
       "patches": [
         {
           "seq": 1,
@@ -8159,6 +8159,18 @@
           "restartRequired": true,
           "fileCount": 302,
           "deletedCount": 296
+        },
+        {
+          "seq": 62,
+          "id": "744",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-744/patch-744.zip",
+          "sha256": "cd045a647e1dc05ac5373615a2391640759416b3b70f757713558b965511d203",
+          "size": 55083,
+          "description": "Kick trending endpoint fix (stream/livestreams/en)",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 2,
+          "deletedCount": 0
         }
       ]
     }
