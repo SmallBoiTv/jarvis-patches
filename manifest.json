@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 68,
+      "latestSeq": 69,
       "patches": [
         {
           "seq": 1,
@@ -8242,6 +8242,18 @@
           "date": "2026-12-01",
           "restartRequired": false,
           "fileCount": 297,
+          "deletedCount": 296
+        },
+        {
+          "seq": 69,
+          "id": "751",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-751/patch-751.zip",
+          "sha256": "0a8bb6fd61781cb3fd5aff7a702e5f3e7a4723f5960e59afc292b9a0264f940a",
+          "size": 72045012,
+          "description": "Kick VOD enumeration via yt-dlp flat-playlist (kick.com/video/<uuid> dead), trending dedupe, manual browser posts resolve account profileId, post jobs jump starvation queue, postToPlatform milestones, placeholder titles trigger SEO gen",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 306,
           "deletedCount": 296
         }
       ]
