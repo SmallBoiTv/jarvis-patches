@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 69,
+      "latestSeq": 70,
       "patches": [
         {
           "seq": 1,
@@ -8255,6 +8255,18 @@
           "restartRequired": true,
           "fileCount": 306,
           "deletedCount": 296
+        },
+        {
+          "seq": 70,
+          "id": "752",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-752/patch-752.zip",
+          "sha256": "395d7defa56600a5040ccb34dcf66004c7edbfcd0473f962e5b5d1b161b05608",
+          "size": 428742,
+          "description": "YouTube posting: dismiss hashtag-autocomplete overlay eating Next/Publish clicks, wizard step verification, daily-upload-limit fail-fast, lenient SEO title parse for small models",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 6,
+          "deletedCount": 0
         }
       ]
     }
