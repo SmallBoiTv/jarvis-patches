@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 62,
+      "latestSeq": 63,
       "patches": [
         {
           "seq": 1,
@@ -8170,6 +8170,18 @@
           "date": "2026-12-01",
           "restartRequired": true,
           "fileCount": 2,
+          "deletedCount": 0
+        },
+        {
+          "seq": 63,
+          "id": "745",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-745/patch-745.zip",
+          "sha256": "4eadf66d231562816eb848d3d1ffa419fbbfef633e3e87692505f27f8ea91291",
+          "size": 56349,
+          "description": "Kick trending uses featured-livestreams endpoint (real viewer counts)",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 3,
           "deletedCount": 0
         }
       ]
