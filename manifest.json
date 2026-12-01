@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 73,
+      "latestSeq": 74,
       "patches": [
         {
           "seq": 1,
@@ -8302,6 +8302,18 @@
           "date": "2026-12-01",
           "restartRequired": true,
           "fileCount": 300,
+          "deletedCount": 296
+        },
+        {
+          "seq": 74,
+          "id": "756",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-756/patch-756.zip",
+          "sha256": "650af0c51781bc81cb2be672b25fc77a338be2eeac01868fa2fa020bab23674c",
+          "size": 71561969,
+          "description": "clips share: provider/model menu + editable title + gen timeout",
+          "date": "2026-12-01",
+          "restartRequired": false,
+          "fileCount": 297,
           "deletedCount": 296
         }
       ]
