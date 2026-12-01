@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 63,
+      "latestSeq": 64,
       "patches": [
         {
           "seq": 1,
@@ -8182,6 +8182,18 @@
           "date": "2026-12-01",
           "restartRequired": true,
           "fileCount": 3,
+          "deletedCount": 0
+        },
+        {
+          "seq": 64,
+          "id": "746",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-746/patch-746.zip",
+          "sha256": "ca4e586f07becf86a6fcc3200230f62d9009de75f8c8dc88acbd8049b075b18b",
+          "size": 59165,
+          "description": "Kill clip subprocesses on app quit + dead-activity watchdog in yt-dlp downloads (orphan/zombie fix)",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 4,
           "deletedCount": 0
         }
       ]
