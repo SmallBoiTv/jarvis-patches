@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 70,
+      "latestSeq": 71,
       "patches": [
         {
           "seq": 1,
@@ -8267,6 +8267,18 @@
           "restartRequired": true,
           "fileCount": 6,
           "deletedCount": 0
+        },
+        {
+          "seq": 71,
+          "id": "753",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-753/patch-753.zip",
+          "sha256": "028503e373a73f2f47d83db10bddfc66e37f1f53995e2deba109cbbcfd5a6e2c",
+          "size": 71740071,
+          "description": "Watch live for Kick + YouTube (embed players) alongside Twitch HLS",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 302,
+          "deletedCount": 296
         }
       ]
     }
