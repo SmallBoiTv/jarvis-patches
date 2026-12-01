@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 72,
+      "latestSeq": 73,
       "patches": [
         {
           "seq": 1,
@@ -8291,6 +8291,18 @@
           "restartRequired": true,
           "fileCount": 3,
           "deletedCount": 0
+        },
+        {
+          "seq": 73,
+          "id": "755",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-755/patch-755.zip",
+          "sha256": "6ad636610d4337aeee1ff7f9f2b8211fc7164058277d1837cb19aa696533f234",
+          "size": 71693439,
+          "description": "AI Clips: generate title+description button in share box; YouTube Studio unbooted-shell (white page) detection + reload",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 300,
+          "deletedCount": 296
         }
       ]
     }
