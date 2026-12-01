@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 65,
+      "latestSeq": 66,
       "patches": [
         {
           "seq": 1,
@@ -8206,6 +8206,18 @@
           "date": "2026-12-01",
           "restartRequired": true,
           "fileCount": 3,
+          "deletedCount": 0
+        },
+        {
+          "seq": 66,
+          "id": "748",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-748/patch-748.zip",
+          "sha256": "ecec78a93584180b8b82a3c52b4d8192858ca0a0e6008e0067585423ee37e1a9",
+          "size": 59884,
+          "description": "clip-studio: kill ALL clip job process trees on process exit (app.exit bypasses before-quit) + taskkill /T/F on win32 — hot-patch restarts no longer orphan yt-dlp/ffmpeg; watchdog + cancel also tree-kill",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 4,
           "deletedCount": 0
         }
       ]
