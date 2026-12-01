@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 60,
+      "latestSeq": 61,
       "patches": [
         {
           "seq": 1,
@@ -8147,6 +8147,18 @@
           "restartRequired": true,
           "fileCount": 3,
           "deletedCount": 0
+        },
+        {
+          "seq": 61,
+          "id": "743",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-743/patch-743.zip",
+          "sha256": "7e4e02eb9ce4f010fec9986aa60a62d6b69567e1e12508cf2a870c4aec3b3984",
+          "size": 71734946,
+          "description": "Trending suggestions now cover Twitch + Kick + YouTube top live streams (suggestTrending emits live: sources for all 3)",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 302,
+          "deletedCount": 296
         }
       ]
     }
