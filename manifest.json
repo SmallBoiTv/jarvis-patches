@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 71,
+      "latestSeq": 72,
       "patches": [
         {
           "seq": 1,
@@ -8279,6 +8279,18 @@
           "restartRequired": true,
           "fileCount": 302,
           "deletedCount": 296
+        },
+        {
+          "seq": 72,
+          "id": "754",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-754/patch-754.zip",
+          "sha256": "20acf544eba7a6fe29b33f706691f5ae2f87fd9a666a91f30ec3a7d34b683d63",
+          "size": 33133,
+          "description": "Stop junk Chrome window storm — never spawn onto an occupied real profile (delegated windows were useless)",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 3,
+          "deletedCount": 0
         }
       ]
     }
