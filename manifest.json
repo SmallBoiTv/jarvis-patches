@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 59,
+      "latestSeq": 60,
       "patches": [
         {
           "seq": 1,
@@ -8135,6 +8135,18 @@
           "restartRequired": true,
           "fileCount": 300,
           "deletedCount": 296
+        },
+        {
+          "seq": 60,
+          "id": "742",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-742/patch-742.zip",
+          "sha256": "3a87741aa72c831ef06dbd51308c11f15990002c4503cc790a428b5cc24f80f0",
+          "size": 18939,
+          "description": "Stream downloads auto-delete after 24h (clip-studio/downloads); stale .part sweep stays at 6h",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 3,
+          "deletedCount": 0
         }
       ]
     }
