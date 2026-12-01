@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 66,
+      "latestSeq": 67,
       "patches": [
         {
           "seq": 1,
@@ -8218,6 +8218,18 @@
           "date": "2026-12-01",
           "restartRequired": true,
           "fileCount": 4,
+          "deletedCount": 0
+        },
+        {
+          "seq": 67,
+          "id": "749",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-749/patch-749.zip",
+          "sha256": "e9c1b44486004a865b074bdccc22d177ee8643021eef8b845755975b6e002573",
+          "size": 75224,
+          "description": "clip-studio: whisper GPU→CPU fallback — Vulkan init OOM (vk_error_unknown_error kv-cache alloc) no longer kills transcription; failed chunks retry on CPU build + whisperGpuBroken skips GPU for later chunks",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 7,
           "deletedCount": 0
         }
       ]
