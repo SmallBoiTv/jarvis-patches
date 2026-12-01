@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 64,
+      "latestSeq": 65,
       "patches": [
         {
           "seq": 1,
@@ -8194,6 +8194,18 @@
           "date": "2026-12-01",
           "restartRequired": true,
           "fileCount": 4,
+          "deletedCount": 0
+        },
+        {
+          "seq": 65,
+          "id": "747",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-747/patch-747.zip",
+          "sha256": "5563accc6643c6f623c2d6d9278a1aaed34734f2476f4d9f1c13c7084bcb9ade",
+          "size": 57489,
+          "description": "Reuse check probes candidates + skips .temp partials (garbage downloads no longer burn farm runs)",
+          "date": "2026-12-01",
+          "restartRequired": true,
+          "fileCount": 3,
           "deletedCount": 0
         }
       ]
