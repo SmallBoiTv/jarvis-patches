@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 67,
+      "latestSeq": 68,
       "patches": [
         {
           "seq": 1,
@@ -8231,6 +8231,18 @@
           "restartRequired": true,
           "fileCount": 7,
           "deletedCount": 0
+        },
+        {
+          "seq": 68,
+          "id": "750",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-750/patch-750.zip",
+          "sha256": "5dc1f5baff6b05d200f2e005bda3da9337bf03257d90042e264ae8fb00e7ab18",
+          "size": 71560385,
+          "description": "clip titles+descriptions: titleGen polishes EVERY candidate (transcript fragments no longer post raw), streamer-aware viral-hook prompt, stronger YT description with streamer channel link + source VOD link + Jarvis promo kept",
+          "date": "2026-12-01",
+          "restartRequired": false,
+          "fileCount": 297,
+          "deletedCount": 296
         }
       ]
     }
