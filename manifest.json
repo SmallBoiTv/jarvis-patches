@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 77,
+      "latestSeq": 78,
       "patches": [
         {
           "seq": 1,
@@ -8351,6 +8351,18 @@
           "restartRequired": true,
           "fileCount": 301,
           "deletedCount": 297
+        },
+        {
+          "seq": 78,
+          "id": "760",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-760/patch-760.zip",
+          "sha256": "d0e5183f4698b0bc8e8a3db27b3f9e3d02893ebfc69c09c6e48e94f8e0d45fce",
+          "size": 71624042,
+          "description": "clips ingest: 720p format cap (was 20-40GB uncapped downloads) + download progress wired to ingest bar",
+          "date": "2026-12-02",
+          "restartRequired": true,
+          "fileCount": 300,
+          "deletedCount": 296
         }
       ]
     }
