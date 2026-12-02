@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 75,
+      "latestSeq": 76,
       "patches": [
         {
           "seq": 1,
@@ -8327,6 +8327,18 @@
           "restartRequired": true,
           "fileCount": 309,
           "deletedCount": 296
+        },
+        {
+          "seq": 76,
+          "id": "758",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-758/patch-758.zip",
+          "sha256": "44ded4ce897259f96d553772dc301776ed0ab215bc57a9c0e3bdf02bcf4da294",
+          "size": 674928,
+          "description": "freeze fix: forensic watchdog + remotion spawnSync 15min main-block + media-stats execSync -> async",
+          "date": "2026-12-02",
+          "restartRequired": true,
+          "fileCount": 13,
+          "deletedCount": 0
         }
       ]
     }
