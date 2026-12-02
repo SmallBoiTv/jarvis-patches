@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 78,
+      "latestSeq": 79,
       "patches": [
         {
           "seq": 1,
@@ -8362,6 +8362,18 @@
           "date": "2026-12-02",
           "restartRequired": true,
           "fileCount": 300,
+          "deletedCount": 296
+        },
+        {
+          "seq": 79,
+          "id": "761",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-761/patch-761.zip",
+          "sha256": "9058366691623b37ecf92f6088c68a77f5438f3244bb6b7f6176aa358da16fb8",
+          "size": 71564108,
+          "description": "clips share: video missing from posts — derive media URL when outUrl absent, no more silent no-op buttons",
+          "date": "2026-12-02",
+          "restartRequired": false,
+          "fileCount": 297,
           "deletedCount": 296
         }
       ]
