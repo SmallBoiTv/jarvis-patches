@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 74,
+      "latestSeq": 75,
       "patches": [
         {
           "seq": 1,
@@ -8314,6 +8314,18 @@
           "date": "2026-12-01",
           "restartRequired": false,
           "fileCount": 297,
+          "deletedCount": 296
+        },
+        {
+          "seq": 75,
+          "id": "757",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-757/patch-757.zip",
+          "sha256": "435321f20c1a31d33ae06871751ec9afcd7dcbc9effce23b45f3afde883b7174",
+          "size": 71777955,
+          "description": "media gallery freeze fix + streamer names in titles + hype detection + llm timeout + studio content check",
+          "date": "2026-12-02",
+          "restartRequired": true,
+          "fileCount": 309,
           "deletedCount": 296
         }
       ]
