@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 80,
+      "latestSeq": 81,
       "patches": [
         {
           "seq": 1,
@@ -8387,6 +8387,18 @@
           "restartRequired": true,
           "fileCount": 3,
           "deletedCount": 0
+        },
+        {
+          "seq": 81,
+          "id": "763",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-763/patch-763.zip",
+          "sha256": "21d3bf6a73d76d13920ffb7cccc1a18c50a20a66a20f3e9f338c3c4d65d50097",
+          "size": 71564088,
+          "description": "fix AI Clips page crash: ensureClipOutUrl was component-scoped, ShareBox is a separate component — moved to module scope",
+          "date": "2026-12-02",
+          "restartRequired": false,
+          "fileCount": 297,
+          "deletedCount": 296
         }
       ]
     }
