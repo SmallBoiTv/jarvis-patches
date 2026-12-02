@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 76,
+      "latestSeq": 77,
       "patches": [
         {
           "seq": 1,
@@ -8339,6 +8339,18 @@
           "restartRequired": true,
           "fileCount": 13,
           "deletedCount": 0
+        },
+        {
+          "seq": 77,
+          "id": "759",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-759/patch-759.zip",
+          "sha256": "5cd596deaa07786d5d98b219b05aebfc4fda273f127c0762558faeee3c803e01",
+          "size": 71660813,
+          "description": "media gallery freeze fix: windowed rendering (72 cards max vs 1500) + time-sliced scan + async purge",
+          "date": "2026-12-02",
+          "restartRequired": true,
+          "fileCount": 301,
+          "deletedCount": 297
         }
       ]
     }
