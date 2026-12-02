@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 79,
+      "latestSeq": 80,
       "patches": [
         {
           "seq": 1,
@@ -8375,6 +8375,18 @@
           "restartRequired": false,
           "fileCount": 297,
           "deletedCount": 296
+        },
+        {
+          "seq": 80,
+          "id": "762",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-762/patch-762.zip",
+          "sha256": "a5199ee3412e9614d67f5d04875c10b2a453e43788707fa860bfd9f0a67ae2ad",
+          "size": 298248,
+          "description": "autopilot: video posts get 60min job timeout (18min default killed every clip upload mid-wizard, retry loop forever)",
+          "date": "2026-12-02",
+          "restartRequired": true,
+          "fileCount": 3,
+          "deletedCount": 0
         }
       ]
     }
