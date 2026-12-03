@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 81,
+      "latestSeq": 82,
       "patches": [
         {
           "seq": 1,
@@ -8399,6 +8399,18 @@
           "restartRequired": false,
           "fileCount": 297,
           "deletedCount": 296
+        },
+        {
+          "seq": 82,
+          "id": "764",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-764/patch-764.zip",
+          "sha256": "f3ed024c141beb644ee916e94f2b139548bb6e59083fa99d23144589317db48c",
+          "size": 165660,
+          "description": "YouTube Studio dead-SPA fix: anti-throttling launch flags + rAF-death detection with frontmost reload — wizard can advance so posts publish Public instead of stalling as drafts",
+          "date": "2026-12-03",
+          "restartRequired": true,
+          "fileCount": 6,
+          "deletedCount": 0
         }
       ]
     }
