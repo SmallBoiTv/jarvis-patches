@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 83,
+      "latestSeq": 84,
       "patches": [
         {
           "seq": 1,
@@ -8422,6 +8422,18 @@
           "date": "2026-12-03",
           "restartRequired": false,
           "fileCount": 297,
+          "deletedCount": 296
+        },
+        {
+          "seq": 84,
+          "id": "766",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-766/patch-766.zip",
+          "sha256": "23702934e72274848c86c44319b4d37746b6ca20502033f1139fd9de6f6af033",
+          "size": 71757307,
+          "description": "YouTube wizard fix (new stepper DOM detection + inner-button clicks + create entry) — posts publish Public; clip farm back-catalog mining so sources never go dry",
+          "date": "2026-12-03",
+          "restartRequired": true,
+          "fileCount": 303,
           "deletedCount": 296
         }
       ]
