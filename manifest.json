@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 85,
+      "latestSeq": 86,
       "patches": [
         {
           "seq": 1,
@@ -8446,6 +8446,18 @@
           "date": "2026-12-03",
           "restartRequired": true,
           "fileCount": 6,
+          "deletedCount": 0
+        },
+        {
+          "seq": 86,
+          "id": "768",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-768/patch-768.zip",
+          "sha256": "b1b78d21e0d04f837a2e65f17fe973007dfafbd392d5358bba96c71965aee6c7",
+          "size": 136506,
+          "description": "YouTube: direct-to-upload navigation (skip heavy home page), tab crash+dialog logging, splice repair — fixes silent 3.5min black-box death before wizard",
+          "date": "2026-12-03",
+          "restartRequired": true,
+          "fileCount": 5,
           "deletedCount": 0
         }
       ]
