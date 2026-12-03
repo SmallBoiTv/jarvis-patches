@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 86,
+      "latestSeq": 87,
       "patches": [
         {
           "seq": 1,
@@ -8458,6 +8458,18 @@
           "date": "2026-12-03",
           "restartRequired": true,
           "fileCount": 5,
+          "deletedCount": 0
+        },
+        {
+          "seq": 87,
+          "id": "769",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-769/patch-769.zip",
+          "sha256": "d290935ca8d832a085cd18c48246b777771cac568ce5b8567368a2f6e45b4ec8",
+          "size": 279576,
+          "description": "YouTube content-based wizard detection (stepper element is gone from Studio), manual-post priority + preemption of background posts, cancel-post backend",
+          "date": "2026-12-03",
+          "restartRequired": true,
+          "fileCount": 9,
           "deletedCount": 0
         }
       ]
