@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 82,
+      "latestSeq": 83,
       "patches": [
         {
           "seq": 1,
@@ -8411,6 +8411,18 @@
           "restartRequired": true,
           "fileCount": 6,
           "deletedCount": 0
+        },
+        {
+          "seq": 83,
+          "id": "765",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-765/patch-765.zip",
+          "sha256": "778ffb35bf29b6d78ee5eee66f41d65bb1f42280110d72a598d825402735d8df",
+          "size": 71564137,
+          "description": "AI Clips share box remembers last-selected accounts across sessions — restores saved picks instead of select-all default",
+          "date": "2026-12-03",
+          "restartRequired": false,
+          "fileCount": 297,
+          "deletedCount": 296
         }
       ]
     }
