@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 84,
+      "latestSeq": 85,
       "patches": [
         {
           "seq": 1,
@@ -8435,6 +8435,18 @@
           "restartRequired": true,
           "fileCount": 303,
           "deletedCount": 296
+        },
+        {
+          "seq": 85,
+          "id": "767",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-767/patch-767.zip",
+          "sha256": "2c8ec855e505f612cc9d1c68221b348ecf2ff97c448ff77eef2a334b57c7decb",
+          "size": 142670,
+          "description": "YouTube wizard: stop Escape closing the dialog; reopen via upload monitor edit button — fixes every post landing as draft",
+          "date": "2026-12-03",
+          "restartRequired": true,
+          "fileCount": 6,
+          "deletedCount": 0
         }
       ]
     }
