@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 87,
+      "latestSeq": 88,
       "patches": [
         {
           "seq": 1,
@@ -8471,6 +8471,18 @@
           "restartRequired": true,
           "fileCount": 9,
           "deletedCount": 0
+        },
+        {
+          "seq": 88,
+          "id": "770",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-770/patch-770.zip",
+          "sha256": "9da5dc1427fdd3ff172cb46a8f486c40d2376790b46dddf71ded62bb5067ea30",
+          "size": 71709478,
+          "description": "AI Clips: caption placement (bottom-anchored default + offset/preview), viral-moment settings (focus, reaction sensitivity, chat weight, seeded reactions, edge refine), YouTube @channel VOD farming with back-catalog walk, redesigned 4-tab settings rail",
+          "date": "2026-12-14",
+          "restartRequired": true,
+          "fileCount": 303,
+          "deletedCount": 297
         }
       ]
     }
