@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 93,
+      "latestSeq": 94,
       "patches": [
         {
           "seq": 1,
@@ -8543,6 +8543,18 @@
           "restartRequired": true,
           "fileCount": 4,
           "deletedCount": 0
+        },
+        {
+          "seq": 94,
+          "id": "776",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-776/patch-776.zip",
+          "sha256": "ba915d651a452bff156100f2c2c82b3b6b53537a7fa5560ff4931278aa2a24c8",
+          "size": 71878451,
+          "description": "AI Clips Social tab: multi-account selection (cross-post per account via own Chrome profile) + account-scoped enqueue dedup",
+          "date": "2026-12-14",
+          "restartRequired": true,
+          "fileCount": 300,
+          "deletedCount": 296
         }
       ]
     }
