@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 91,
+      "latestSeq": 92,
       "patches": [
         {
           "seq": 1,
@@ -8519,6 +8519,18 @@
           "restartRequired": true,
           "fileCount": 303,
           "deletedCount": 296
+        },
+        {
+          "seq": 92,
+          "id": "774",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-774/patch-774.zip",
+          "sha256": "b45d4be6aff8893c06f047e6e08abc3eeada9b10053ad44e07e9d8390a07a58f",
+          "size": 443314,
+          "description": "AI Clips: atomic long-text insertion (kill char-by-char typing delay) + wizard phase milestones + YouTube guarantee log",
+          "date": "2026-12-14",
+          "restartRequired": true,
+          "fileCount": 6,
+          "deletedCount": 0
         }
       ]
     }
