@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 95,
+      "latestSeq": 96,
       "patches": [
         {
           "seq": 1,
@@ -8563,6 +8563,18 @@
           "sha256": "0448838de77408d22c94cdf71827503ed2025026db87b92bb9db380773846674",
           "size": 304136,
           "description": "AI Clips: profile-bound accounts always post via Chrome browser; API path throws when nothing lands (no silent fake-posted)",
+          "date": "2026-12-14",
+          "restartRequired": true,
+          "fileCount": 3,
+          "deletedCount": 0
+        },
+        {
+          "seq": 96,
+          "id": "778",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-778/patch-778.zip",
+          "sha256": "6941f947470490a6cb5ddc1ea33264813a3ace8ccc30f35ed8e2ba110024fd66",
+          "size": 304804,
+          "description": "AI Clips: third SEO description section toward 4900 cap (streamer title + channel/Jarvis/Duels guarantees)",
           "date": "2026-12-14",
           "restartRequired": true,
           "fileCount": 3,
