@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 88,
+      "latestSeq": 89,
       "patches": [
         {
           "seq": 1,
@@ -8482,6 +8482,18 @@
           "date": "2026-12-14",
           "restartRequired": true,
           "fileCount": 303,
+          "deletedCount": 297
+        },
+        {
+          "seq": 89,
+          "id": "771",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-771/patch-771.zip",
+          "sha256": "7cfce91641d2ac0f946282cbbaccc40575bdad03833109380987dc57a5fb4b67",
+          "size": 71648993,
+          "description": "AI Clips: preset bar on every tab + steering presets + persisted settings, expanded Kick/YouTube farm presets, per-platform Live/VOD toggles",
+          "date": "2026-12-14",
+          "restartRequired": false,
+          "fileCount": 298,
           "deletedCount": 297
         }
       ]
