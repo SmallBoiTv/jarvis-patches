@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 89,
+      "latestSeq": 90,
       "patches": [
         {
           "seq": 1,
@@ -8495,6 +8495,18 @@
           "restartRequired": false,
           "fileCount": 298,
           "deletedCount": 297
+        },
+        {
+          "seq": 90,
+          "id": "772",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-772/patch-772.zip",
+          "sha256": "409fdf0fa8af8d17eebe5408139df54ce2ec9f765bb319c42aed7de270f0ef24",
+          "size": 72102351,
+          "description": "AI Clips farm: priority lane + durable post outcomes (no double-posts), YouTube visibility/draft/schedule settings, Chrome browser account selector, centred stacked layout",
+          "date": "2026-12-14",
+          "restartRequired": true,
+          "fileCount": 311,
+          "deletedCount": 296
         }
       ]
     }
