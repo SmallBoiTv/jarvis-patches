@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 97,
+      "latestSeq": 98,
       "patches": [
         {
           "seq": 1,
@@ -8590,6 +8590,18 @@
           "date": "2026-12-14",
           "restartRequired": true,
           "fileCount": 299,
+          "deletedCount": 296
+        },
+        {
+          "seq": 98,
+          "id": "780",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-780/patch-780.zip",
+          "sha256": "e232e05b701a71093f7245ac121791ecf7cf4e7f4f420adc91cd2dd655a220e3",
+          "size": 71716170,
+          "description": "AI Clips: faster YouTube start (skip duplicate upload navigation, atomic title typing) + first-seconds hook score for clip ranking",
+          "date": "2026-12-14",
+          "restartRequired": true,
+          "fileCount": 300,
           "deletedCount": 296
         }
       ]
