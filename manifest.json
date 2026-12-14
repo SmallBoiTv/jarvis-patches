@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 90,
+      "latestSeq": 91,
       "patches": [
         {
           "seq": 1,
@@ -8506,6 +8506,18 @@
           "date": "2026-12-14",
           "restartRequired": true,
           "fileCount": 311,
+          "deletedCount": 296
+        },
+        {
+          "seq": 91,
+          "id": "773",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-773/patch-773.zip",
+          "sha256": "390b771d3e99a9683adec2cfc37a2dd5dc6020dc3f9bbbd0ebf8468e86da7b0e",
+          "size": 72015912,
+          "description": "AI Clips: fix YouTube wizard Escape root cause + fail-fast guards, bounded viral SEO gen with streamer-title/Jarvis/Duels Legends guarantees (4900 cap), Social rail tab",
+          "date": "2026-12-14",
+          "restartRequired": true,
+          "fileCount": 303,
           "deletedCount": 296
         }
       ]
