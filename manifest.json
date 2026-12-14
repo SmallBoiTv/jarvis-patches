@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 94,
+      "latestSeq": 95,
       "patches": [
         {
           "seq": 1,
@@ -8555,6 +8555,18 @@
           "restartRequired": true,
           "fileCount": 300,
           "deletedCount": 296
+        },
+        {
+          "seq": 95,
+          "id": "777",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-777/patch-777.zip",
+          "sha256": "0448838de77408d22c94cdf71827503ed2025026db87b92bb9db380773846674",
+          "size": 304136,
+          "description": "AI Clips: profile-bound accounts always post via Chrome browser; API path throws when nothing lands (no silent fake-posted)",
+          "date": "2026-12-14",
+          "restartRequired": true,
+          "fileCount": 3,
+          "deletedCount": 0
         }
       ]
     }
