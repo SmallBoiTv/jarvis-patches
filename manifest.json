@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 96,
+      "latestSeq": 97,
       "patches": [
         {
           "seq": 1,
@@ -8579,6 +8579,18 @@
           "restartRequired": true,
           "fileCount": 3,
           "deletedCount": 0
+        },
+        {
+          "seq": 97,
+          "id": "779",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-779/patch-779.zip",
+          "sha256": "90f4eccd61f629b520d59070bd17a5abcf1255a2b34646de5fa153a4ead46349",
+          "size": 71871522,
+          "description": "AI Clips: Shorts/Video format setting (Social tab) — explicit or aspect-auto, drives poster classification",
+          "date": "2026-12-14",
+          "restartRequired": true,
+          "fileCount": 299,
+          "deletedCount": 296
         }
       ]
     }
