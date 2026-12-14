@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 99,
+      "latestSeq": 100,
       "patches": [
         {
           "seq": 1,
@@ -8614,6 +8614,18 @@
           "date": "2026-12-14",
           "restartRequired": true,
           "fileCount": 304,
+          "deletedCount": 296
+        },
+        {
+          "seq": 100,
+          "id": "782",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-782/patch-782.zip",
+          "sha256": "577897208d8bc93129b5398dc5a0753802ab2ea75b42d0ac9ea68fa236cea4ec",
+          "size": 71575901,
+          "description": "AI Clips: unify clip-modal Share box onto the Social-tab system (priority lane, Chrome profiles, upload modes/format, guarantees, scheduled Studio publish)",
+          "date": "2026-12-14",
+          "restartRequired": false,
+          "fileCount": 297,
           "deletedCount": 296
         }
       ]
