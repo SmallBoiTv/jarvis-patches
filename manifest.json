@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 98,
+      "latestSeq": 99,
       "patches": [
         {
           "seq": 1,
@@ -8602,6 +8602,18 @@
           "date": "2026-12-14",
           "restartRequired": true,
           "fileCount": 300,
+          "deletedCount": 296
+        },
+        {
+          "seq": 99,
+          "id": "781",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-781/patch-781.zip",
+          "sha256": "83e9fa2f554beb72493ee255ffbca41c3fc31315dd79e70281916f852cf6e5aa",
+          "size": 72047796,
+          "description": "AI Clips: trim upload waits + warm profile retention, per-channel score calibration, title A/B + trend keywords, face-energy signal",
+          "date": "2026-12-14",
+          "restartRequired": true,
+          "fileCount": 304,
           "deletedCount": 296
         }
       ]
