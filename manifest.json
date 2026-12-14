@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 92,
+      "latestSeq": 93,
       "patches": [
         {
           "seq": 1,
@@ -8530,6 +8530,18 @@
           "date": "2026-12-14",
           "restartRequired": true,
           "fileCount": 6,
+          "deletedCount": 0
+        },
+        {
+          "seq": 93,
+          "id": "775",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-775/patch-775.zip",
+          "sha256": "c1eb886b8b642fe422aafe62de11558d4dafdb7877b00f118a780259c4c3b1bc",
+          "size": 394023,
+          "description": "AI Clips: skip SEO gen stall for real titles, second SEO section toward 4900 desc cap, faster uploads-dialog open",
+          "date": "2026-12-14",
+          "restartRequired": true,
+          "fileCount": 4,
           "deletedCount": 0
         }
       ]
