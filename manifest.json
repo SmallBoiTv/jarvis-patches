@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 104,
+      "latestSeq": 105,
       "patches": [
         {
           "seq": 1,
@@ -8675,6 +8675,18 @@
           "restartRequired": false,
           "fileCount": 298,
           "deletedCount": 297
+        },
+        {
+          "seq": 105,
+          "id": "787",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-787/patch-787.zip",
+          "sha256": "a9cf3efa9d63bb6e95ff03b652a9489f8148da68c243c6ede2651aa9aeb87b05",
+          "size": 71587707,
+          "description": "AI Clips: provider/model menu in Clip Assistant header (synced with Chat page selection)",
+          "date": "2026-12-15",
+          "restartRequired": false,
+          "fileCount": 297,
+          "deletedCount": 296
         }
       ]
     }
