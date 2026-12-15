@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 106,
+      "latestSeq": 107,
       "patches": [
         {
           "seq": 1,
@@ -8698,6 +8698,18 @@
           "date": "2026-12-15",
           "restartRequired": true,
           "fileCount": 301,
+          "deletedCount": 296
+        },
+        {
+          "seq": 107,
+          "id": "789",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-789/patch-789.zip",
+          "sha256": "82a2beadc3db3d35c5dd689a6ac7cfb58247a041433746f732152f7e62610f4a",
+          "size": 71773327,
+          "description": "AI Clips: 10GB download cap + farm failure backoff, streamer-name download filenames, assistant v2 (search videos/streamers, watch display, edit/flip/trim intents, inline video)",
+          "date": "2026-12-15",
+          "restartRequired": true,
+          "fileCount": 303,
           "deletedCount": 296
         }
       ]
