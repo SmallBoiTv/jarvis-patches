@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 103,
+      "latestSeq": 104,
       "patches": [
         {
           "seq": 1,
@@ -8663,6 +8663,18 @@
           "restartRequired": false,
           "fileCount": 297,
           "deletedCount": 296
+        },
+        {
+          "seq": 104,
+          "id": "786",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-786/patch-786.zip",
+          "sha256": "a0ff9ce2c6d1e853bccedb0a420ad1ecca14bdc11587cb780b6869967e6a45f6",
+          "size": 71662225,
+          "description": "AI Clips: auto-delete downloaded sources rule + queue video previews + AI Clip Assistant bot (chat-page model, live watch, posting, editor, titles/thumbnails)",
+          "date": "2026-12-15",
+          "restartRequired": false,
+          "fileCount": 298,
+          "deletedCount": 297
         }
       ]
     }
