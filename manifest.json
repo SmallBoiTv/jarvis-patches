@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 101,
+      "latestSeq": 102,
       "patches": [
         {
           "seq": 1,
@@ -8636,6 +8636,18 @@
           "size": 71576413,
           "description": "AI Clips: Share box reads live Social-tab config at submit time (fresh priority/profile/visibility/format, no stale snapshot)",
           "date": "2026-12-14",
+          "restartRequired": false,
+          "fileCount": 297,
+          "deletedCount": 296
+        },
+        {
+          "seq": 102,
+          "id": "784",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-784/patch-784.zip",
+          "sha256": "b3bd269a971ab0a512bd03563dddc90090ed2cd6806f45c12359423245c01631",
+          "size": 71576196,
+          "description": "AI Clips: Share box Post now feedback — result banner at top, always-clickable buttons with validation messages (was: silent, banner below fold)",
+          "date": "2026-12-15",
           "restartRequired": false,
           "fileCount": 297,
           "deletedCount": 296
