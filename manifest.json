@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 112,
+      "latestSeq": 113,
       "patches": [
         {
           "seq": 1,
@@ -8770,6 +8770,18 @@
           "date": "2026-12-15",
           "restartRequired": false,
           "fileCount": 297,
+          "deletedCount": 296
+        },
+        {
+          "seq": 113,
+          "id": "795",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-795/patch-795.zip",
+          "sha256": "5ede991851f4afd73f579217e0ccf3dad841c3876c0d8cb879891694c60a2c18",
+          "size": 71934492,
+          "description": "AI Clips reliability + learning + fingerprints + dashboard: crash-aware poster fail-fast, draft monitor verification, media zero-byte guard, composer/preview self-heal; per-channel viral learning loop (deltas + winning title formats); per-channel render fingerprints; channel network dashboard + downloads prune safety",
+          "date": "2026-12-15",
+          "restartRequired": true,
+          "fileCount": 305,
           "deletedCount": 296
         }
       ]
