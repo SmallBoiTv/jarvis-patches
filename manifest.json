@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 102,
+      "latestSeq": 103,
       "patches": [
         {
           "seq": 1,
@@ -8647,6 +8647,18 @@
           "sha256": "b3bd269a971ab0a512bd03563dddc90090ed2cd6806f45c12359423245c01631",
           "size": 71576196,
           "description": "AI Clips: Share box Post now feedback — result banner at top, always-clickable buttons with validation messages (was: silent, banner below fold)",
+          "date": "2026-12-15",
+          "restartRequired": false,
+          "fileCount": 297,
+          "deletedCount": 296
+        },
+        {
+          "seq": 103,
+          "id": "785",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-785/patch-785.zip",
+          "sha256": "9216914ddb89d459c736cb605bc1a05628dd61bfaa3277ae9c808dd742b03715",
+          "size": 71577593,
+          "description": "AI Clips: live approvals queue embedded in Social tab (approve/reject in place, posting/failed states, clips filter)",
           "date": "2026-12-15",
           "restartRequired": false,
           "fileCount": 297,
