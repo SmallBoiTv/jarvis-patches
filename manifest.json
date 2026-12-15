@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 111,
+      "latestSeq": 112,
       "patches": [
         {
           "seq": 1,
@@ -8759,6 +8759,18 @@
           "restartRequired": false,
           "fileCount": 298,
           "deletedCount": 297
+        },
+        {
+          "seq": 112,
+          "id": "794",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-794/patch-794.zip",
+          "sha256": "264c38e49a441d34feffe03052c84d9904b97d3577856680bf0e302ae4b66696",
+          "size": 71607247,
+          "description": "AI Clips: hook-first cold opening (1-2s), spaced uploads 120m/3-day, smart multi-channel network (per-channel pacing + unique viral SEO per channel), high-quality master renders",
+          "date": "2026-12-15",
+          "restartRequired": false,
+          "fileCount": 297,
+          "deletedCount": 296
         }
       ]
     }
