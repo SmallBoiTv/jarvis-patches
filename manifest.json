@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 110,
+      "latestSeq": 111,
       "patches": [
         {
           "seq": 1,
@@ -8743,6 +8743,18 @@
           "sha256": "25408fbdac728e8658d1d329afae4a9a7156ac65378ca7626b8cf076dcd6598d",
           "size": 71677322,
           "description": "AI Clips: Clip Assistant panel redesign — slimmer 320px glass console, compact header + model strip, segmented Chat/Schedules tabs, single-row icon quick-action rail, glass composer with auto-grow + round send, restyled schedules cards/form, chat always opens on Chat with history, new sidebar Clip Assistant launcher button",
+          "date": "2026-12-15",
+          "restartRequired": false,
+          "fileCount": 298,
+          "deletedCount": 297
+        },
+        {
+          "seq": 111,
+          "id": "793",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-793/patch-793.zip",
+          "sha256": "69be0527a60b67e759ac1974de9003fd930626317fec2fe88c53ec1a7aa6b57c",
+          "size": 71679063,
+          "description": "AI Clips: Clip Assistant panel is now a compact floating card (440px wide x 680px tall, right-aligned, rounded); quick-action rail scrolls both ways with mouse wheel, click-drag, edge arrow buttons and slim scrollbar; new always-visible Clip Assistant button in the left sidebar (Create & Studios nav + top-level) that opens AI Clips with the assistant; floating Clip Assistant launcher when panel is closed; chat always reopens on the Chat tab with history",
           "date": "2026-12-15",
           "restartRequired": false,
           "fileCount": 298,
