@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 107,
+      "latestSeq": 108,
       "patches": [
         {
           "seq": 1,
@@ -8711,6 +8711,18 @@
           "restartRequired": true,
           "fileCount": 303,
           "deletedCount": 296
+        },
+        {
+          "seq": 108,
+          "id": "790",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-790/patch-790.zip",
+          "sha256": "fde669d162f747b9daed00ec66018fd8aac023a14077c52cf61772b69ea1f4bb",
+          "size": 71669731,
+          "description": "AI Clips: Clip Assistant holographic redesign + inline video/YouTube embeds in chat + clip cards with Post/Editor actions",
+          "date": "2026-12-15",
+          "restartRequired": false,
+          "fileCount": 298,
+          "deletedCount": 297
         }
       ]
     }
