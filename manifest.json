@@ -7426,7 +7426,7 @@
     },
     "1.0.925": {
       "filemap": "filemaps/1.0.925.json",
-      "latestSeq": 105,
+      "latestSeq": 106,
       "patches": [
         {
           "seq": 1,
@@ -8686,6 +8686,18 @@
           "date": "2026-12-15",
           "restartRequired": false,
           "fileCount": 297,
+          "deletedCount": 296
+        },
+        {
+          "seq": 106,
+          "id": "788",
+          "url": "https://github.com/SmallBoiTv/jarvis-patches/releases/download/patch-788/patch-788.zip",
+          "sha256": "52b6590e0a0cf5ca89b0d6e32f99acb674c931231226ab613d3e2893ed949078",
+          "size": 71608976,
+          "description": "AI Clips: originality filters (grade presets, mirror flip, frame border) in pipeline, panel and Clip Assistant",
+          "date": "2026-12-15",
+          "restartRequired": true,
+          "fileCount": 301,
           "deletedCount": 296
         }
       ]
