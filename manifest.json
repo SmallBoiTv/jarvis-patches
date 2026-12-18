@@ -8785,6 +8785,11 @@
           "deletedCount": 296
         }
       ]
+    },
+    "1.0.930": {
+      "filemap": "filemaps/1.0.930.json",
+      "latestSeq": 0,
+      "patches": []
     }
   }
 }
